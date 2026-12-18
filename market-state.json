@@ -1165,6 +1165,86 @@
         }
       },
       "listed": true
+    },
+    "community_242235968_microscope_scale_layer_r": {
+      "id": "community_242235968_microscope_scale_layer_r",
+      "original_id": "microscope_scale_layer_r",
+      "owner": {
+        "id": 242235968,
+        "login": "XvZiQiang"
+      },
+      "collaborators": [],
+      "metadata": {
+        "cache_dir": "cache",
+        "category": {
+          "en": "Image Processing",
+          "zh": "图像处理"
+        },
+        "command_template": "Rscript --vanilla /scripts/scripts/native.R {payload} {example} {input_dir}",
+        "description": {
+          "en": "Use the built-in R environment to extract scale bars from microscopy images and edit labels and bar lengths across a folder. Supports JPEG, PNG and single-page TIFF. The plugin ZIP includes sample files.",
+          "zh": "使用内置 R 环境提取显微图像中的比例尺，可批量修改同一文件夹内图片的标注文字和尺线长度。支持 JPEG、PNG 和单页 TIFF，插件压缩包内含示例文件。"
+        },
+        "execution_mode": "merge",
+        "id": "community_242235968_microscope_scale_layer_r",
+        "local_binary": false,
+        "name": {
+          "en": "Microscope Scale Layer (R)",
+          "zh": "显微图像比例尺图层（R）"
+        },
+        "outputs": [],
+        "parameters": [
+          {
+            "id": "example",
+            "required": false,
+            "type": "file"
+          },
+          {
+            "id": "input_dir",
+            "required": false,
+            "type": "directory"
+          },
+          {
+            "id": "payload",
+            "required": true,
+            "type": "text"
+          }
+        ],
+        "run_mode": "webapp",
+        "type": "cli",
+        "version": "1.0.0",
+        "webapp_bridge": {
+          "allow_user_paths": true,
+          "allowed_roots": [
+            "outputs",
+            "plugin"
+          ],
+          "enabled": true,
+          "file_extensions": [
+            "jpg",
+            "jpeg",
+            "png",
+            "tif",
+            "tiff"
+          ]
+        },
+        "webapp_entry": "index.html",
+        "developer_signature": {
+          "developer": "XvZiQiang"
+        },
+        "marketplace": {
+          "source": "github:jianbai-design/PrimiGenius-community-plugins",
+          "owner_github_id": 242235968,
+          "owner_login": "XvZiQiang",
+          "submitted_by": {
+            "id": 242235968,
+            "login": "XvZiQiang"
+          }
+        }
+      },
+      "published": null,
+      "files": {},
+      "listed": true
     }
   },
   "requests": {
@@ -3851,6 +3931,355 @@
       "changelog": "修复多行文本批量输入与取消保留 SRA 缓存无效问题，支持注释/表头、环境变量代理、多端 MULTI 文库、pigz 多线程校验与批量流水线并行预取。",
       "status": "published",
       "reason": ""
+    },
+    "20": {
+      "kind": "release",
+      "issue": 20,
+      "author": {
+        "id": 242235968,
+        "login": "XvZiQiang"
+      },
+      "owner": {
+        "id": 242235968,
+        "login": "XvZiQiang"
+      },
+      "plugin_id": "community_242235968_microscope_scale_layer_r",
+      "original_id": "microscope_scale_layer_r",
+      "version": "1.0.0",
+      "source": {
+        "repository": "XvZiQiang/PrimiGenius-market-uploads",
+        "release_id": 488090196,
+        "asset_id": 901713397,
+        "sha256": "cefafc73f4df7f32de1a490c7653e2e4b7469b8f8a2df2a26debba05b406eaf0",
+        "commit": "ce0179063318de8a968ffdb35038d279a2ead220",
+        "path": "plugins/community_242235968_microscope_scale_layer_r",
+        "index_sha": "2a2f2a69aba5ed90e8d666f09fe30124be2c5038",
+        "preview_path": ".primigenius-preview/community_242235968_microscope_scale_layer_r"
+      },
+      "metadata": {
+        "cache_dir": "cache",
+        "category": {
+          "en": "Image Processing",
+          "zh": "图像处理"
+        },
+        "command_template": "Rscript --vanilla /scripts/scripts/native.R {payload} {example} {input_dir}",
+        "description": {
+          "en": "Use the built-in R environment to extract scale bars from microscopy images and edit labels and bar lengths across a folder. Supports JPEG, PNG and single-page TIFF. The plugin ZIP includes sample files.",
+          "zh": "使用内置 R 环境提取显微图像中的比例尺，可批量修改同一文件夹内图片的标注文字和尺线长度。支持 JPEG、PNG 和单页 TIFF，插件压缩包内含示例文件。"
+        },
+        "execution_mode": "merge",
+        "id": "community_242235968_microscope_scale_layer_r",
+        "local_binary": false,
+        "name": {
+          "en": "Microscope Scale Layer (R)",
+          "zh": "显微图像比例尺图层（R）"
+        },
+        "outputs": [],
+        "parameters": [
+          {
+            "id": "example",
+            "required": false,
+            "type": "file"
+          },
+          {
+            "id": "input_dir",
+            "required": false,
+            "type": "directory"
+          },
+          {
+            "id": "payload",
+            "required": true,
+            "type": "text"
+          }
+        ],
+        "run_mode": "webapp",
+        "type": "cli",
+        "version": "1.0.0",
+        "webapp_bridge": {
+          "allow_user_paths": true,
+          "allowed_roots": [
+            "outputs",
+            "plugin"
+          ],
+          "enabled": true,
+          "file_extensions": [
+            "jpg",
+            "jpeg",
+            "png",
+            "tif",
+            "tiff"
+          ]
+        },
+        "webapp_entry": "index.html",
+        "developer_signature": {
+          "developer": "XvZiQiang"
+        },
+        "marketplace": {
+          "source": "github:jianbai-design/PrimiGenius-community-plugins",
+          "owner_github_id": 242235968,
+          "owner_login": "XvZiQiang",
+          "submitted_by": {
+            "id": 242235968,
+            "login": "XvZiQiang"
+          }
+        }
+      },
+      "sha256": "45e9b73c2e97524e837728557bc2b496748f1a4de586134724b7fe6bbe721ef9",
+      "size": 4783335,
+      "files": {
+        "LICENSE": {
+          "sha256": "38dc937a05662ef8708f485f35f20e3374f99d89c308894c57f35300c3895e6b",
+          "size": 1092
+        },
+        "Microscope Scale Layer-test-figure/1.jpg": {
+          "sha256": "2ceb878576c745b846ecebd56d55b18a647b82b8fdfdc9a77ba6d059ca76a7c7",
+          "size": 190083
+        },
+        "Microscope Scale Layer-test-figure/input-folder/2.jpg": {
+          "sha256": "89c7849dd65f88d2c576d6b93abae970cc6ad094641a0a62fd7b936b74a44629",
+          "size": 159889
+        },
+        "Microscope Scale Layer-test-figure-2/1.tif": {
+          "sha256": "d19c5e31e4fddd40b3606d363c2a7ba107b10647f3a0029ea1d4d03aa01d17a9",
+          "size": 3003586
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/2.tif": {
+          "sha256": "229e3dcbb905c95da82050786f2a3c17e737f1a558580298e38b0542f27444b7",
+          "size": 1231736
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/3.tif": {
+          "sha256": "c026e546a3e0b4df00eb62b1e19f52ac8d45000747b531f1a81cf14f5c7a1550",
+          "size": 287102
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/4.tif": {
+          "sha256": "65eb5920a7b7ec1aca2f736c802e3507f8c80847ceea8d2de438f104356a36da",
+          "size": 802946
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/5.jpg": {
+          "sha256": "0d06c6a1afad499ed42449672d26a7bf80be8d15260543b79ab7f44297394702",
+          "size": 108713
+        },
+        "Microscope Scale Layer-test-figure.zip": {
+          "sha256": "474373ce858920d46104782d3ead27cb3a40d621c2b09ba04dba7e4aacddf9cd",
+          "size": 350261
+        },
+        "README.md": {
+          "sha256": "6b9b7b4433aa7d917961ea25976266ed53215b650f5531c68264cdf68feec30d",
+          "size": 2611
+        },
+        "app.js": {
+          "sha256": "d44f96503e736beffbb7965fd05b541f2acb0f3afec12d633b4fa144c857b477",
+          "size": 23684
+        },
+        "config.json": {
+          "sha256": "d76d5322d85a6643096c03eb2846b4936cdeabb87f7c53f092d071963de11f41",
+          "size": 1791
+        },
+        "embedded-bridge.js": {
+          "sha256": "9bc1985ab6923bef1926f02a4022c3be2515a67efe990777b48ca0b762375383",
+          "size": 4797
+        },
+        "host-language.js": {
+          "sha256": "db3b65ddf99b83ff27da469ff02dee391ed26b791de26e610985fb32902701ea",
+          "size": 1176
+        },
+        "index.html": {
+          "sha256": "55bd04878ce917ac6202fd395e0aeca487e9be0e8deb81bd1c15a6c6b97763f3",
+          "size": 4935
+        },
+        "scripts/native.R": {
+          "sha256": "8bdc772d32435c63a5979d69fbf6dbd09d959ae864a2d8873a36b78c971685ac",
+          "size": 2046
+        },
+        "scripts/scale_layer.R": {
+          "sha256": "bc1dd7789673f148ac9811d0657b1db113351ea9a597f8605d0f67264dfe17de",
+          "size": 12887
+        },
+        "style.css": {
+          "sha256": "5dec9e80220d6aac9a86392d64b0a519d75c1c8fa88dcede86f5c06cd27d3474",
+          "size": 4627
+        },
+        "tests/language-host.js": {
+          "sha256": "d82252b504ecb662bfd6b63490dc447da41ae420a40037ececf3ef8362821115",
+          "size": 1679
+        },
+        "tests/run_checks.R": {
+          "sha256": "953a8ad3800fb1b363fd9eec0a3fab0f864018715625f2588066f8d703707225",
+          "size": 1318
+        },
+        "tests/test_embedded_bridge.cjs": {
+          "sha256": "6b8af6718ce4e4e6968c6e5a86e12b9db5b25e4bcb6dd9db9c5bbae144c096e3",
+          "size": 2511
+        },
+        "tests/test_host_language.cjs": {
+          "sha256": "91b47da20afdd221c60b567b9725bfb17ba385dc5c2187f623887b38f0828b70",
+          "size": 3240
+        },
+        "tests/test_language_browser.cjs": {
+          "sha256": "56789a586b14c782954952d7c50cd1198a665a9ac43a97f355b65fed4fd7421b",
+          "size": 12006
+        },
+        "tests/test_runtime_relay.cjs": {
+          "sha256": "e5f7e9621783bd166f83e83e175538795b5b5a4e467465a29334b32a82fb2a8f",
+          "size": 1181
+        },
+        "tests/test_scale_layer.R": {
+          "sha256": "ffc0ff3f143634618d02c772f76114392d37fe52fa638340e7eeae6c5af37635",
+          "size": 1790
+        },
+        "tests/test_viewport.cjs": {
+          "sha256": "388de94b0acd18e35b79b41cc277e06f34ef04d50a990f98ef0a76fc8344fe4e",
+          "size": 1299
+        },
+        "vendor/jpeg_0.1-12.tar.gz": {
+          "sha256": "ba821fcb2b7e02d39995441d73956e4f2de528349a393e3630df1a3e0401a9f0",
+          "size": 19336
+        },
+        "vendor/jsonlite_2.0.0.tar.gz": {
+          "sha256": "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d",
+          "size": 1055849
+        },
+        "vendor/png_0.1-9.tar.gz": {
+          "sha256": "0b8502363c6f5c73cf284dee4fd1416f5adf4115b6ae9a1e09531c143b978589",
+          "size": 24939
+        },
+        "vendor/tiff_0.1-12.tar.gz": {
+          "sha256": "df10ce719f92597572763182f7cb03686b8d7fb9123d036a4daf5b10738e815c",
+          "size": 68272
+        },
+        "viewport.js": {
+          "sha256": "bf2f010ca179f913b4d77ddcdcec27bf0d59b7d226ff3472067a8fb638c69b51",
+          "size": 2102
+        }
+      },
+      "changes": [
+        {
+          "path": "LICENSE",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure-2/1.tif",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure-2/input-folder/2.tif",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure-2/input-folder/3.tif",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure-2/input-folder/4.tif",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure-2/input-folder/5.jpg",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure.zip",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure/1.jpg",
+          "change": "added"
+        },
+        {
+          "path": "Microscope Scale Layer-test-figure/input-folder/2.jpg",
+          "change": "added"
+        },
+        {
+          "path": "README.md",
+          "change": "added"
+        },
+        {
+          "path": "app.js",
+          "change": "added"
+        },
+        {
+          "path": "config.json",
+          "change": "added"
+        },
+        {
+          "path": "embedded-bridge.js",
+          "change": "added"
+        },
+        {
+          "path": "host-language.js",
+          "change": "added"
+        },
+        {
+          "path": "index.html",
+          "change": "added"
+        },
+        {
+          "path": "scripts/native.R",
+          "change": "added"
+        },
+        {
+          "path": "scripts/scale_layer.R",
+          "change": "added"
+        },
+        {
+          "path": "style.css",
+          "change": "added"
+        },
+        {
+          "path": "tests/language-host.js",
+          "change": "added"
+        },
+        {
+          "path": "tests/run_checks.R",
+          "change": "added"
+        },
+        {
+          "path": "tests/test_embedded_bridge.cjs",
+          "change": "added"
+        },
+        {
+          "path": "tests/test_host_language.cjs",
+          "change": "added"
+        },
+        {
+          "path": "tests/test_language_browser.cjs",
+          "change": "added"
+        },
+        {
+          "path": "tests/test_runtime_relay.cjs",
+          "change": "added"
+        },
+        {
+          "path": "tests/test_scale_layer.R",
+          "change": "added"
+        },
+        {
+          "path": "tests/test_viewport.cjs",
+          "change": "added"
+        },
+        {
+          "path": "vendor/jpeg_0.1-12.tar.gz",
+          "change": "added"
+        },
+        {
+          "path": "vendor/jsonlite_2.0.0.tar.gz",
+          "change": "added"
+        },
+        {
+          "path": "vendor/png_0.1-9.tar.gz",
+          "change": "added"
+        },
+        {
+          "path": "vendor/tiff_0.1-12.tar.gz",
+          "change": "added"
+        },
+        {
+          "path": "viewport.js",
+          "change": "added"
+        }
+      ],
+      "changelog": "WebApp：使用内置 R 环境提取显微图像中的比例尺，可批量修改同一文件夹内图片的标注文字和尺线长度。支持 JPEG、PNG 和单页 TIFF，插件压缩包内含示例文件",
+      "status": "pending_review"
     }
   },
   "blocked": [],
@@ -4177,6 +4606,16 @@
       "issue": 19,
       "action": "approve",
       "at": "2026-11-24T02:51:10Z"
+    },
+    {
+      "event": "issue:20",
+      "actor": {
+        "id": 242235968,
+        "login": "XvZiQiang"
+      },
+      "issue": 20,
+      "action": "submit",
+      "at": "2026-12-18T15:25:35Z"
     }
   ],
   "schema": 1
