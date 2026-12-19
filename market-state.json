@@ -1242,8 +1242,146 @@
           }
         }
       },
-      "published": null,
-      "files": {},
+      "published": {
+        "id": "community_242235968_microscope_scale_layer_r",
+        "version": "1.0.0",
+        "sha256": "45e9b73c2e97524e837728557bc2b496748f1a4de586134724b7fe6bbe721ef9",
+        "size": 4783335,
+        "owner_github_id": 242235968,
+        "source": "github:jianbai-design/PrimiGenius-community-plugins",
+        "tag": "community_242235968_microscope_scale_layer_r-v1.0.0",
+        "asset": "community_242235968_microscope_scale_layer_r-1.0.0.zip",
+        "min_app_version": "0.0.0",
+        "manifest": "eyJhc3NldCI6ImNvbW11bml0eV8yNDIyMzU5NjhfbWljcm9zY29wZV9zY2FsZV9sYXllcl9yLTEuMC4wLnppcCIsImlkIjoiY29tbXVuaXR5XzI0MjIzNTk2OF9taWNyb3Njb3BlX3NjYWxlX2xheWVyX3IiLCJtaW5fYXBwX3ZlcnNpb24iOiIwLjAuMCIsIm93bmVyX2dpdGh1Yl9pZCI6MjQyMjM1OTY4LCJzaGEyNTYiOiI0NWU5YjczYzJlOTc1MjRlODM3NzI4NTU3YmMyYjQ5Njc0OGYxYTRkZTU4NjEzNDcyNGI3ZmU2YmJlNzIxZWY5Iiwic2l6ZSI6NDc4MzMzNSwic291cmNlIjoiZ2l0aHViOmppYW5iYWktZGVzaWduL1ByaW1pR2VuaXVzLWNvbW11bml0eS1wbHVnaW5zIiwidGFnIjoiY29tbXVuaXR5XzI0MjIzNTk2OF9taWNyb3Njb3BlX3NjYWxlX2xheWVyX3ItdjEuMC4wIiwidmVyc2lvbiI6IjEuMC4wIn0=",
+        "signature": "cxtS+Uk/JRDlhB9XPVHFD/tUhaaCzNjuGhsrCd+P47KRyV1an+LfCAseKGcJP+v3OEkcsiyMa/WgN+v0y2ZNnBJ5LqWBoDEEpauPkE1Ux4qi0I1QvWpvJEUH4TC3Gl7Q5TIdQL9snACxGPeR5Alv95w2/6Enu7buK8U8k26+Vl0YmqSD4OFWQE16fs/Y7KUYrCfLp+xtwNTcutSnMbTabku6fQVPdAwekclK2V2rwe4styz+JKOPcHDf4SIdBiH739SxEmAvl51L0htYC1yYRwJ0WZ8UgjsaMo9aUYQvepJtgTBHAJubYzGex4jZPN0nm06uvA81RAZoGFYVqEcHaqkM9OYbTvNAxukE+eLgwmTyWcc11cDOAkqBoAtBac9fX5w4OWWtFwr8gPn3cflV+xvokNx99P2FzplyFGb0Qi/5Q+IGsgOu1dwRk5YsELKKHpraQRjl2QuYIWrKcU4Weq/Jsbee8fOix7NjpzVxroOYDoixUhOiUHJRG/HLyzWx",
+        "url": "https://github.com/jianbai-design/PrimiGenius-community-plugins/releases/tag/community_242235968_microscope_scale_layer_r-v1.0.0"
+      },
+      "files": {
+        "LICENSE": {
+          "sha256": "38dc937a05662ef8708f485f35f20e3374f99d89c308894c57f35300c3895e6b",
+          "size": 1092
+        },
+        "Microscope Scale Layer-test-figure/1.jpg": {
+          "sha256": "2ceb878576c745b846ecebd56d55b18a647b82b8fdfdc9a77ba6d059ca76a7c7",
+          "size": 190083
+        },
+        "Microscope Scale Layer-test-figure/input-folder/2.jpg": {
+          "sha256": "89c7849dd65f88d2c576d6b93abae970cc6ad094641a0a62fd7b936b74a44629",
+          "size": 159889
+        },
+        "Microscope Scale Layer-test-figure-2/1.tif": {
+          "sha256": "d19c5e31e4fddd40b3606d363c2a7ba107b10647f3a0029ea1d4d03aa01d17a9",
+          "size": 3003586
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/2.tif": {
+          "sha256": "229e3dcbb905c95da82050786f2a3c17e737f1a558580298e38b0542f27444b7",
+          "size": 1231736
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/3.tif": {
+          "sha256": "c026e546a3e0b4df00eb62b1e19f52ac8d45000747b531f1a81cf14f5c7a1550",
+          "size": 287102
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/4.tif": {
+          "sha256": "65eb5920a7b7ec1aca2f736c802e3507f8c80847ceea8d2de438f104356a36da",
+          "size": 802946
+        },
+        "Microscope Scale Layer-test-figure-2/input-folder/5.jpg": {
+          "sha256": "0d06c6a1afad499ed42449672d26a7bf80be8d15260543b79ab7f44297394702",
+          "size": 108713
+        },
+        "Microscope Scale Layer-test-figure.zip": {
+          "sha256": "474373ce858920d46104782d3ead27cb3a40d621c2b09ba04dba7e4aacddf9cd",
+          "size": 350261
+        },
+        "README.md": {
+          "sha256": "6b9b7b4433aa7d917961ea25976266ed53215b650f5531c68264cdf68feec30d",
+          "size": 2611
+        },
+        "app.js": {
+          "sha256": "d44f96503e736beffbb7965fd05b541f2acb0f3afec12d633b4fa144c857b477",
+          "size": 23684
+        },
+        "config.json": {
+          "sha256": "d76d5322d85a6643096c03eb2846b4936cdeabb87f7c53f092d071963de11f41",
+          "size": 1791
+        },
+        "embedded-bridge.js": {
+          "sha256": "9bc1985ab6923bef1926f02a4022c3be2515a67efe990777b48ca0b762375383",
+          "size": 4797
+        },
+        "host-language.js": {
+          "sha256": "db3b65ddf99b83ff27da469ff02dee391ed26b791de26e610985fb32902701ea",
+          "size": 1176
+        },
+        "index.html": {
+          "sha256": "55bd04878ce917ac6202fd395e0aeca487e9be0e8deb81bd1c15a6c6b97763f3",
+          "size": 4935
+        },
+        "scripts/native.R": {
+          "sha256": "8bdc772d32435c63a5979d69fbf6dbd09d959ae864a2d8873a36b78c971685ac",
+          "size": 2046
+        },
+        "scripts/scale_layer.R": {
+          "sha256": "bc1dd7789673f148ac9811d0657b1db113351ea9a597f8605d0f67264dfe17de",
+          "size": 12887
+        },
+        "style.css": {
+          "sha256": "5dec9e80220d6aac9a86392d64b0a519d75c1c8fa88dcede86f5c06cd27d3474",
+          "size": 4627
+        },
+        "tests/language-host.js": {
+          "sha256": "d82252b504ecb662bfd6b63490dc447da41ae420a40037ececf3ef8362821115",
+          "size": 1679
+        },
+        "tests/run_checks.R": {
+          "sha256": "953a8ad3800fb1b363fd9eec0a3fab0f864018715625f2588066f8d703707225",
+          "size": 1318
+        },
+        "tests/test_embedded_bridge.cjs": {
+          "sha256": "6b8af6718ce4e4e6968c6e5a86e12b9db5b25e4bcb6dd9db9c5bbae144c096e3",
+          "size": 2511
+        },
+        "tests/test_host_language.cjs": {
+          "sha256": "91b47da20afdd221c60b567b9725bfb17ba385dc5c2187f623887b38f0828b70",
+          "size": 3240
+        },
+        "tests/test_language_browser.cjs": {
+          "sha256": "56789a586b14c782954952d7c50cd1198a665a9ac43a97f355b65fed4fd7421b",
+          "size": 12006
+        },
+        "tests/test_runtime_relay.cjs": {
+          "sha256": "e5f7e9621783bd166f83e83e175538795b5b5a4e467465a29334b32a82fb2a8f",
+          "size": 1181
+        },
+        "tests/test_scale_layer.R": {
+          "sha256": "ffc0ff3f143634618d02c772f76114392d37fe52fa638340e7eeae6c5af37635",
+          "size": 1790
+        },
+        "tests/test_viewport.cjs": {
+          "sha256": "388de94b0acd18e35b79b41cc277e06f34ef04d50a990f98ef0a76fc8344fe4e",
+          "size": 1299
+        },
+        "vendor/jpeg_0.1-12.tar.gz": {
+          "sha256": "ba821fcb2b7e02d39995441d73956e4f2de528349a393e3630df1a3e0401a9f0",
+          "size": 19336
+        },
+        "vendor/jsonlite_2.0.0.tar.gz": {
+          "sha256": "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d",
+          "size": 1055849
+        },
+        "vendor/png_0.1-9.tar.gz": {
+          "sha256": "0b8502363c6f5c73cf284dee4fd1416f5adf4115b6ae9a1e09531c143b978589",
+          "size": 24939
+        },
+        "vendor/tiff_0.1-12.tar.gz": {
+          "sha256": "df10ce719f92597572763182f7cb03686b8d7fb9123d036a4daf5b10738e815c",
+          "size": 68272
+        },
+        "viewport.js": {
+          "sha256": "bf2f010ca179f913b4d77ddcdcec27bf0d59b7d226ff3472067a8fb638c69b51",
+          "size": 2102
+        }
+      },
       "listed": true
     }
   },
@@ -4279,7 +4417,8 @@
         }
       ],
       "changelog": "WebApp：使用内置 R 环境提取显微图像中的比例尺，可批量修改同一文件夹内图片的标注文字和尺线长度。支持 JPEG、PNG 和单页 TIFF，插件压缩包内含示例文件",
-      "status": "pending_review"
+      "status": "published",
+      "reason": ""
     }
   },
   "blocked": [],
@@ -4616,6 +4755,16 @@
       "issue": 20,
       "action": "submit",
       "at": "2026-12-18T15:25:35Z"
+    },
+    {
+      "event": "comment:7859007979",
+      "actor": {
+        "id": 134767426,
+        "login": "jianbai-design"
+      },
+      "issue": 20,
+      "action": "approve",
+      "at": "2026-12-19T02:09:32Z"
     }
   ],
   "schema": 1
